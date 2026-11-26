@@ -1,0 +1,43 @@
+{
+  "name": "Amber CRT",
+  "base": "dark",
+  "overrides": {
+    "claude": "#ffb000",
+    "text": "#ffcc66",
+    "inverseText": "#1a1200",
+    "inactive": "#8a6a2a",
+    "subtle": "#5c4618",
+    "suggestion": "#ffd27f",
+    "permission": "#ff9a1f",
+    "remember": "#e8c170",
+
+    "success": "#b5c95a",
+    "error": "#ff5f3a",
+    "warning": "#ffd000",
+    "merged": "#d99a5b",
+
+    "promptBorder": "#a67400",
+    "planMode": "#6fb3a8",
+    "autoAccept": "#ff8c1a",
+    "bashBorder": "#ff6a00",
+    "ide": "#c9a14a",
+    "fastMode": "#ffe14d",
+
+    "diffAdded": "#2e3a12",
+    "diffRemoved": "#4a1a0e",
+    "diffAddedDimmed": "#222a10",
+    "diffRemovedDimmed": "#33150c",
+    "diffAddedWord": "#56701e",
+    "diffRemovedWord": "#8a2c14",
+
+    "userMessageBackground": "#241a08",
+    "userMessageBackgroundHover": "#2e220b",
+    "selectionBg": "#5c4210",
+
+    "claudeShimmer": "#ffd480",
+    "warningShimmer": "#fff080",
+    "permissionShimmer": "#ffc27a",
+    "promptBorderShimmer": "#d9a020",
+    "inactiveShimmer": "#b08d4a"
+  }
+}
