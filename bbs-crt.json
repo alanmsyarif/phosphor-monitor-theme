@@ -1,0 +1,43 @@
+{
+  "name": "BBS CRT",
+  "base": "dark",
+  "overrides": {
+    "claude": "#e84fd8",
+    "text": "#5fd7d7",
+    "inverseText": "#03060c",
+    "inactive": "#2f7f86",
+    "subtle": "#17454a",
+    "suggestion": "#8ff0f0",
+    "permission": "#6f86ff",
+    "remember": "#c08fe0",
+
+    "success": "#5fe35f",
+    "error": "#ff4f6f",
+    "warning": "#ffd75f",
+    "merged": "#b070ff",
+
+    "promptBorder": "#2aa8b0",
+    "planMode": "#5f7fff",
+    "autoAccept": "#9fff5f",
+    "bashBorder": "#ff5fd7",
+    "ide": "#4fa8ff",
+    "fastMode": "#ffe066",
+
+    "diffAdded": "#0c3326",
+    "diffRemoved": "#40102c",
+    "diffAddedDimmed": "#08241c",
+    "diffRemovedDimmed": "#2c0c20",
+    "diffAddedWord": "#1a6a4a",
+    "diffRemovedWord": "#80205a",
+
+    "userMessageBackground": "#0a1240",
+    "userMessageBackgroundHover": "#0e1852",
+    "selectionBg": "#1c2fb0",
+
+    "claudeShimmer": "#ff9af0",
+    "warningShimmer": "#ffeba8",
+    "permissionShimmer": "#a8b6ff",
+    "promptBorderShimmer": "#5fe0e8",
+    "inactiveShimmer": "#4fa8ae"
+  }
+}

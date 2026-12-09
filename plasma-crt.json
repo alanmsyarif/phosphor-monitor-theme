@@ -1,0 +1,43 @@
+{
+  "name": "Plasma CRT",
+  "base": "dark",
+  "overrides": {
+    "claude": "#ff5a1f",
+    "text": "#ff8a5c",
+    "inverseText": "#1a0600",
+    "inactive": "#8a3a22",
+    "subtle": "#5c2212",
+    "suggestion": "#ffa680",
+    "permission": "#ffb000",
+    "remember": "#e89a78",
+
+    "success": "#b5c95a",
+    "error": "#ff2a4a",
+    "warning": "#ffd000",
+    "merged": "#d97a9b",
+
+    "promptBorder": "#a6380a",
+    "planMode": "#6fb3a8",
+    "autoAccept": "#ffb02a",
+    "bashBorder": "#ff2a00",
+    "ide": "#c96a4a",
+    "fastMode": "#ffe14d",
+
+    "diffAdded": "#2e3a12",
+    "diffRemoved": "#4a0e1e",
+    "diffAddedDimmed": "#222a10",
+    "diffRemovedDimmed": "#330c16",
+    "diffAddedWord": "#56701e",
+    "diffRemovedWord": "#8a1430",
+
+    "userMessageBackground": "#240c04",
+    "userMessageBackgroundHover": "#2e1006",
+    "selectionBg": "#5c1e0a",
+
+    "claudeShimmer": "#ff9a6b",
+    "warningShimmer": "#fff080",
+    "permissionShimmer": "#ffd27a",
+    "promptBorderShimmer": "#d9541a",
+    "inactiveShimmer": "#b0604a"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "White CRT",
+  "base": "dark",
+  "overrides": {
+    "claude": "#f0f4ff",
+    "text": "#c8d0dc",
+    "inverseText": "#0c0e12",
+    "inactive": "#6b7280",
+    "subtle": "#3a3f48",
+    "suggestion": "#dfe6f2",
+    "permission": "#a8c8ff",
+    "remember": "#b8c4d8",
+
+    "success": "#9ee6a0",
+    "error": "#ff6b6b",
+    "warning": "#ffe08a",
+    "merged": "#c3a6ff",
+
+    "promptBorder": "#8a94a6",
+    "planMode": "#7fc8c8",
+    "autoAccept": "#ffb86b",
+    "bashBorder": "#9fb4d8",
+    "ide": "#a0aec0",
+    "fastMode": "#fff3b0",
+
+    "diffAdded": "#1a3320",
+    "diffRemoved": "#3d1a1a",
+    "diffAddedDimmed": "#142618",
+    "diffRemovedDimmed": "#2b1414",
+    "diffAddedWord": "#2f5e3a",
+    "diffRemovedWord": "#6e2a2a",
+
+    "userMessageBackground": "#1a1d23",
+    "userMessageBackgroundHover": "#22262e",
+    "selectionBg": "#3a4252",
+
+    "claudeShimmer": "#ffffff",
+    "warningShimmer": "#fff2c4",
+    "permissionShimmer": "#d4e4ff",
+    "promptBorderShimmer": "#b8c2d4",
+    "inactiveShimmer": "#9aa3b2"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Green CRT",
+  "base": "dark",
+  "overrides": {
+    "claude": "#33ff66",
+    "text": "#66ff88",
+    "inverseText": "#001a06",
+    "inactive": "#2f7a3e",
+    "subtle": "#1c4a26",
+    "suggestion": "#99ffb0",
+    "permission": "#a8ff3a",
+    "remember": "#8fe0a0",
+
+    "success": "#b8ff5a",
+    "error": "#ff5f3a",
+    "warning": "#e6ff4d",
+    "merged": "#5fd7af",
+
+    "promptBorder": "#1f9a40",
+    "planMode": "#6fb3d8",
+    "autoAccept": "#c6ff1a",
+    "bashBorder": "#00ff9c",
+    "ide": "#4ac98a",
+    "fastMode": "#eaff66",
+
+    "diffAdded": "#123a1a",
+    "diffRemoved": "#4a1a0e",
+    "diffAddedDimmed": "#0e2a14",
+    "diffRemovedDimmed": "#33150c",
+    "diffAddedWord": "#1e7030",
+    "diffRemovedWord": "#8a2c14",
+
+    "userMessageBackground": "#08240f",
+    "userMessageBackgroundHover": "#0b2e14",
+    "selectionBg": "#10522a",
+
+    "claudeShimmer": "#99ffb3",
+    "warningShimmer": "#f4ff99",
+    "permissionShimmer": "#d4ff8a",
+    "promptBorderShimmer": "#3fd066",
+    "inactiveShimmer": "#5aa86a"
+  }
+}
