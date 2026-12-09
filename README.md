@@ -48,9 +48,17 @@ To get the shader on all tabs instead of just the new profiles, open Windows Ter
 
 If environment variables aren't expanded on your version, write the full path instead.
 
-## Tuning
+## Control panel
 
-Edit the numbers at the top of `%USERPROFILE%\.claude\themes\<id>-crt.hlsl`. Windows Terminal reloads the shader when you save. Re-running the installer overwrites those edits; to keep them, edit `amber-crt.hlsl` in the repo instead. Everything except `TINT` carries over to every variant.
+```powershell
+powershell -ExecutionPolicy Bypass -File .\crt-control.ps1
+```
+
+A small window to manage everything without touching files: pick a variant, **Install / Reset** or **Uninstall** it, open its terminal tab, change the glow **Tint**, and drag sliders for every knob in the table below. Changes save as you drag and Windows Terminal reloads the shader, so keep a CRT tab open next to the panel to watch. **Install / Reset** restores the defaults.
+
+## Tuning by hand
+
+Or edit the numbers at the top of `%USERPROFILE%\.claude\themes\<id>-crt.hlsl`. Windows Terminal reloads the shader when you save. Re-running the installer overwrites those edits; to keep them, edit `amber-crt.hlsl` in the repo instead. Everything except `TINT` carries over to every variant.
 
 | Knob | Default | What it does |
 | --- | --- | --- |
