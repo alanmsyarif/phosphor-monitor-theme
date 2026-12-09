@@ -15,6 +15,16 @@ Phosphor-monitor themes for [Claude Code](https://claude.com/claude-code), plus 
 
 The themes work in any terminal. The shader needs **Windows Terminal** (1.13 or newer, with hardware rendering on).
 
+## Showcase
+
+| Amber CRT | Green CRT |
+| --- | --- |
+| ![Amber CRT](docs/amber.png) | ![Green CRT](docs/green.png) |
+| **White CRT** | **Plasma CRT** |
+| ![White CRT](docs/white.png) | ![Plasma CRT](docs/plasma.png) |
+| **BBS CRT** | **Control panel** |
+| ![BBS CRT](docs/bbs.png) | ![CRT Control panel](docs/control-panel.png) |
+
 ## Install
 
 ```powershell
@@ -55,6 +65,8 @@ powershell -ExecutionPolicy Bypass -File .\crt-control.ps1
 ```
 
 A small window to manage everything without touching files: pick a variant, **Install / Reset** or **Uninstall** it, open its terminal tab, change the glow **Tint**, and drag sliders for every knob in the table below. Changes save as you drag and Windows Terminal reloads the shader, so keep a CRT tab open next to the panel to watch. **Install / Reset** restores the defaults.
+
+![CRT Control panel](docs/control-panel.png)
 
 ## Tuning by hand
 
