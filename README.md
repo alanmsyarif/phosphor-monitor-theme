@@ -1,8 +1,8 @@
-# Amber CRT
+# Phosphor Monitor Themes
 
 Phosphor-monitor themes for [Claude Code](https://claude.com/claude-code), plus a Windows Terminal pixel shader that makes the terminal look and move like an old CRT monitor.
 
-- **Claude Code themes** (`<id>-crt.json`): text, accents and diffs in one phosphor color on a near-black background.
+- **Claude Code themes** (`<id>-crt.json`): text, accents and diffs in phosphor colors on a near-black background. Most variants are single-color; BBS mixes cyan, magenta and blue like an ANSI bulletin board.
 - **CRT shader** (`amber-crt.hlsl`): scanlines, phosphor glow, a slow rolling refresh beam with phosphor trail, slight beam misconvergence, rare horizontal-sync slips, subtle flicker, film grain and a vignette. Animated, runs on the GPU. The installer writes one copy per variant with the glow tinted to match.
 
 | Variant | Id | Look |
@@ -18,10 +18,12 @@ The themes work in any terminal. The shader needs **Windows Terminal** (1.13 or 
 ## Install
 
 ```powershell
-git clone <this repo's URL> amber-crt
-cd amber-crt
+git clone https://github.com/alanmsyarif/phospor-monitor-theme
+cd phospor-monitor-theme
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
+
+No git? Download the repo as a ZIP from GitHub (**Code > Download ZIP**), extract it, and run `install.ps1` from that folder. To build a zip with only the install files yourself, run `.\dist.ps1`; it writes `dist\amber-crt.zip`.
 
 That installs all five. To install only some, list their ids:
 
