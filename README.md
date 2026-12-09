@@ -18,8 +18,8 @@ The themes work in any terminal. The shader needs **Windows Terminal** (1.13 or 
 ## Install
 
 ```powershell
-git clone https://github.com/alanmsyarif/phospor-monitor-theme
-cd phospor-monitor-theme
+git clone https://github.com/alanmsyarif/phosphor-monitor-theme
+cd phosphor-monitor-theme
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
