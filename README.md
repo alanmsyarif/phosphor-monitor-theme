@@ -1,6 +1,6 @@
 # Phosphor Monitor Themes
 
-Phosphor-monitor themes for [Claude Code](https://claude.com/claude-code), plus a Windows Terminal pixel shader that makes the terminal look and move like an old CRT monitor.
+Phosphor-monitor themes for Windows Terminal pixel shader that makes the terminal look and move like an old CRT monitor.
 
 - **Claude Code themes** (`<id>-crt.json`): text, accents and diffs in phosphor colors on a near-black background. Most variants are single-color; BBS mixes cyan, magenta and blue like an ANSI bulletin board.
 - **CRT shader** (`amber-crt.hlsl`): scanlines, phosphor glow, a slow rolling refresh beam with phosphor trail, slight beam misconvergence, rare horizontal-sync slips, subtle flicker, film grain and a vignette. Animated, runs on the GPU. The installer writes one copy per variant with the glow tinted to match.
